@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Page</title>
 </head>
 <body>
-    <h1>Contoh Form</h1>
+    <h1>HTML Form Example</h1>
 
-    Nama:
-    <input type="text"><br><br>
+    <form action="#" method="post">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
 
-    Email:
-    <input type="email"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
 
-    <input type="submit" value="Hantar">
-     <p>Siap</p>
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
 
+        <input type="submit" value="Submit">
+    </form>
+
+    <p><a href="index.html">Back to Home Page</a></p>
 </body>
 </html>
